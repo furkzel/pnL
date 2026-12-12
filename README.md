@@ -1,5 +1,13 @@
 # Aktarım Paneli
 
+> [!IMPORTANT]
+> **This project has a successor: [Reconcilia](https://github.com/furkzel/Reconcilia).**
+> Aktarım Paneli is archived and no longer maintained. Its source, documentation and
+> releases are preserved here unchanged for reference.
+>
+> *Bu projenin devamı [Reconcilia](https://github.com/furkzel/Reconcilia) deposundadır;
+> bu depo arşivlenmiştir.*
+
 > **v1.1 "Kurumsal Sürüm" — pre-release (macros only); stable release is still v1.0.**
 > All v1.1 work is in `src/` and passes the portable gates (ASCII, palette, type
 > scale, contrast, MsgBox budget, VBA lint, LibreOffice compile smoke test).
